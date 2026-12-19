@@ -98,7 +98,7 @@ ol.jobs { list-style: none; margin-top: 22px; display: grid; }
 ol.jobs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 13px 0; border-top: 1px solid var(--rule); }
 ol.jobs b { font-weight: 600; }
 ol.jobs li:first-child b::after { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); margin-left: 8px; vertical-align: 2px; }
-.yr { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.yr { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; text-align: right; }
 ul.else p, ol.jobs p { grid-column: 1 / -1; color: var(--muted); font-size: 15px; line-height: 1.45; }
 .edu { margin-top: 26px; color: var(--muted); font-size: 15.5px; }
 .edu b { color: var(--ink); font-weight: 600; }
@@ -128,6 +128,8 @@ ul.else p, ol.jobs p { grid-column: 1 / -1; color: var(--muted); font-size: 15px
   .window .cap { left: var(--gutter); bottom: 14px; font-size: 14px; }
   .text { max-width: none; background: var(--paper); padding: 26px var(--gutter) 64px; position: relative; }
   .body { font-size: 17px; }
+  ol.jobs li { grid-template-columns: minmax(0, 1fr); }
+  ol.jobs .yr { text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) {

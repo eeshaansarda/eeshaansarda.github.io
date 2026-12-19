@@ -215,10 +215,11 @@
     const d = new Date();
     return d.getFullYear() + d.getMonth() / 12;
   };
-  const jobs = [...document.querySelectorAll("#experience [data-start]")].map((li) => ({
-    start: Number(li.dataset.start),
-    end: li.dataset.end === "now" ? yearNow() : Number(li.dataset.end)
-  }));
+  const jobs = [...document.querySelectorAll("#experience [data-spans]")].map((li) =>
+    li.dataset.spans.split(" ").map((span) => {
+      const [start, end] = span.split("-");
+      return { start: Number(start), end: end === "now" ? yearNow() : Number(end) };
+    }));
 
   // The experience drawing and the year labels in #axis share this axis, in drawing coordinates.
   const AXIS_FROM = 2021, AXIS_TO = 2027, AXIS_X0 = 46, AXIS_X1 = 560;
@@ -373,10 +374,13 @@
       const x0 = AXIS_X0, x1 = AXIS_X1, X = (t) => x0 + (Math.min(t, AXIS_TO) - AXIS_FROM) / (AXIS_TO - AXIS_FROM) * (x1 - x0);
       c.fillStyle = SOFT;
       for (let y = AXIS_FROM; y <= AXIS_TO; y++) for (let v = 36; v < 566; v += 16) c.fillRect(X(y) - 1.5, v, 3, 3);
-      jobs.forEach((job, i) => {
+      const top = 300 - ((jobs.length - 1) * 80 + 40) / 2;
+      jobs.forEach((spans, i) => {
         c.fillStyle = i === 0 ? BLUE : INK;
-        rr(c, X(job.start), 62 + i * 80, Math.max(X(job.end) - X(job.start), 16), 40, 10);
-        c.fill();
+        for (const { start, end } of spans) {
+          rr(c, X(start), top + i * 80, Math.max(X(end) - X(start), 16), 40, 10);
+          c.fill();
+        }
       });
       c.fillStyle = INK;
     },
