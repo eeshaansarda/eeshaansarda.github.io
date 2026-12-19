@@ -29,7 +29,8 @@ The animation loop sleeps once the dots settle and wakes on scroll, pointer move
 | `fonts/` | Self-hosted Spectral and Hanken Grotesk, with their SIL Open Font Licenses |
 | `404.html` | The page GitHub Pages shows for missing URLs |
 | `og.png`, `favicon.*`, `apple-touch-icon.png` | Link preview image and icons |
-| `static/` | The résumé PDF |
+| `resume.pdf` | The résumé, built from `resume/resume.tex` |
+| `resume/` | LaTeX sources: `resume.tex` (the linked résumé) and `resume-product.tex` (a product-manager version, not linked) |
 
 ## 🏗️ Run it locally
 
@@ -42,4 +43,5 @@ python3 -m http.server 8000
 
 ## 📄 Résumé
 
-[Resume - Eeshaan Sarda.pdf](./static/Resume%20-%20Eeshaan%20Sarda.pdf)
+[resume.pdf](./resume.pdf), served at [eeshaansarda.github.io/resume.pdf](https://eeshaansarda.github.io/resume.pdf).
+To rebuild it, compile `resume/resume.tex` with pdfLaTeX (two runs) and copy the result to `resume.pdf`.

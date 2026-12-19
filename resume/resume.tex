@@ -1,0 +1,179 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSimpleSubheading}[2]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Eeshaan Sarda} \\ \vspace{1pt}
+    \small \href{mailto:sardaeeshaan@gmail.com}{\underline{sardaeeshaan@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/eeshaansarda}{\underline{linkedin.com/in/eeshaansarda}} $|$
+    \href{https://github.com/eeshaansarda}{\underline{github.com/eeshaansarda}}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of St Andrews}{St Andrews, UK}
+      {B.S. in Computer Science}{2019 -- 2023}
+      \resumeItemListStart
+        \resumeItem{The UK's \href{https://www.theguardian.com/education/ng-interactive/2018/may/29/university-guide-2019-league-table-for-computer-science-information}{\underline{\#1}} university for CS when I enrolled; \textbf{Awarded dean's list} for academic excellence.}
+        \resumeItem{\textbf{Relevant Courses:} Algorithms and Data Structures, Software Engineering, Databases, Programming Languages, Networks, Computer Security, Functional Programming, Game Development, Human Computer Interaction.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {The Scindia School}{Gwalior, India}
+      {High School Diploma (93\% in CBSE)}{2012 -- 2019}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSimpleSubheading
+      {Front End Developer, Simplismart AI}{Aug 2025 -- Now}
+      \resumeItemListStart    
+        \resumeItem{Authored 990+ merged PRs to the platform's web app, about 60\% of its changes; reviewed 200+ PRs.}
+        \resumeItem{Shipped deployments, autoscaling, fine-tuning and playgrounds for 27 model types.}
+        \resumeItem{Replaced IBM Carbon with shadcn and Tailwind, unifying about 60 table files on one engine.}
+        \resumeItem{Upgraded to Next.js 15 and React 19, built the test setup (1 to 256 files), cut \texttt{any} 924 to 565.}
+      \resumeItemListEnd
+
+    \resumeSimpleSubheading
+      {Frontend Engineer, Milaap Social Ventures}{Sep 2024 -- Feb 2025}
+      \resumeItemListStart
+        \resumeItem{Upgraded React version for a 10-year-old 500,000-line codebase at India's largest crowdfunding platform.}
+        \resumeItem{Refactored React Native flows for campaign organizers, improving brand positioning and reducing app size by 30\%.}
+        \resumeItem{Implemented features and redesigned pages using React, Redux, and Ruby on Rails.}      
+      \resumeItemListEnd
+
+    \resumeSimpleSubheading
+      {Co-founder Tech, Pioneer Infosolution Pvt. Ltd.}{Aug 2023 -- Aug 2024 \& Mar 2025 -- July 2025}
+      \resumeItemListStart
+        \resumeItem{Built a React Native mobile app and an interactive MERN stack dashboard to track truck fleets in real-time.}
+        \resumeItem{Developed a cable selector tool using MERN stack, used by 100+ dealers to reduce dependence on sales reps.}
+        \resumeItem{Engineered coupon redemption system to digitize and streamline offline cable sales and incentives.}
+      \resumeItemListEnd
+
+    \resumeSimpleSubheading
+      {Infrastructure Intern, Rustiq Technology}{June 2022 -- July 2022}
+      \resumeItemListStart
+        \resumeItem{Set up $\sim$5 Docker Compose systems simulating Solana clusters; modified and debugged Rust components.}
+        \resumeItem{Researched and configured solana-test-validator with persistent volumes and multi-node coordination.}
+      \resumeItemListEnd
+
+    \resumeSimpleSubheading
+      {Software Engineering Intern, University of St Andrews}{Oct 2021 -- Feb 2022}
+      \resumeItemListStart
+        % generalisation refactoring is an obscure term, need a much better explanation of what was done and why it was complex
+        \resumeItem{Improved support for generic programming by enabling the compiler to handle broader expression patterns.}
+        \resumeItem{Contributed to core language ecosystem while collaborating with faculty and PhD candidates.}
+      \resumeItemListEnd
+
+    \resumeSimpleSubheading
+      {Software Engineering Intern, Dekho Network Pvt. Ltd.}{May 2021 -- Aug 2021}
+      \resumeItemListStart
+        \resumeItem{Built 10+ dynamic landing pages and reusable UI modules using the MERN stack for faster iteration.}
+        \resumeItem{Built backend logic for landing page analytics and lead capture, enabling data-driven campaign insights.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Plero} $|$ \emph{Electron, React, TypeScript, Tailwind CSS, Shadcn/UI, PaddleOCR}}{}
+      \resumeItemListStart
+        \resumeItem{Built an offline-first desktop app that fills, checks and prints a set of shipping documents from PDFs.}
+        \resumeItem{Parsed digital PDFs by text label and scans by drawn zone and OCR, tracing every value to its source.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Academic Journal}  (\href{https://github.com/eeshaansarda/AcademicJournal}{\underline{Github}}) $|$ \emph{MERN Stack, TypeScript, Tailwind CSS, Github Actions, Podman} }{}
+      \resumeItemListStart
+        \resumeItem{Built a web-based journal for peer-reviewed code with submission and review workflows ($\sim$5000 lines of code).}
+        \resumeItem{Implemented user auth using Bcrypt \& JWT, frontend architecture, and key API routes using TypeScript.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Awards}
+  \resumeItemListStart
+    \resumeItem{Winner, St Andrews Hackathon; project selected as best out of 30+ submissions by Google}
+    \resumeItem{Runner-up, Amex Inter-University Challenge; team adjudged 2\textsuperscript{nd} best out of $\sim$300 by American Express.}
+  \resumeItemListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript, TypeScript, Python, Java, C, C++, Rust, Haskell, HTML/CSS} \\
+     \textbf{Frontend Development}{: React, React Native, Next.js, Tailwind CSS, Zod} \\
+     \textbf{Backend \& API Development}{: Node.js, Express.js, Flask, Django, FastAPI, WebSockets, JWT Auth, Helmet} \\
+     \textbf{Databases \& ORMs}{: Prisma ORM, MongoDB, PostgreSQL, MariaDB} \\
+     \textbf{DevOps \& Tools}{: Git, Docker, GitHub Actions, Emacs, Linux, CI/CD, Selenium}
+     }}
+ \end{itemize}
+
+\end{document}
