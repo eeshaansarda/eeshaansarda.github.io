@@ -1,4 +1,3 @@
-
 # 🌌 eeshaansarda.github.io
 
 My personal page: thousands of dots assemble my name, then redraw themselves into a picture of each section as you scroll.
