@@ -1,63 +1,183 @@
 <!doctype html>
-<html class="no-js" lang="">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Eeshaan Sarda</title>
-        <meta name="author" content="Eeshaan Sarda">
-        <meta name="description" content="Computer science graduate from University of St Andrews">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eeshaan Sarda</title>
+<meta name="description" content="Eeshaan Sarda, front end developer at Simplismart, building the product UI people use to deploy and run ML models.">
+<meta name="author" content="Eeshaan Sarda">
+<meta name="theme-color" content="#f4f5f8">
+<link rel="canonical" href="https://eeshaansarda.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eeshaansarda.github.io/">
+<meta property="og:title" content="Eeshaan Sarda">
+<meta property="og:description" content="Front end developer at Simplismart, building the product UI people use to deploy and run ML models.">
+<meta property="og:image" content="https://eeshaansarda.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Eeshaan Sarda drawn in dots, ending in a blue full stop.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/spectral-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // Hide the text the dots will redraw before first paint, so it never flashes.
+  // If the dots have not started after a few seconds (script blocked, GPU refused), show the text again.
+  if (window.WebGL2RenderingContext) {
+    document.documentElement.classList.add("gl");
+    setTimeout(() => {
+      if (!document.documentElement.classList.contains("gl-live")) document.documentElement.classList.remove("gl");
+    }, 5000);
+  }
+</script>
+<script src="js/field.js" defer></script>
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="axis" id="axis" aria-hidden="true"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span><span>2027</span></div>
 
-        <!-- Open Graph Protocol -->
-        <!--
+<header class="hero">
+  <div class="hero-in">
+    <h1 id="name"><span class="w">Eeshaan</span> <span class="w">Sarda<span class="stop">.</span></span></h1>
+    <div class="intro">
+      <p class="lede">Front end developer at Simplismart, building the product UI people use to deploy and run ML models.</p>
+      <div>
+        <p class="aside">Started programming at 11. 30+ projects since, from games to compilers to desktop apps.</p>
+        <nav class="links" aria-label="Elsewhere">
+          <a href="https://github.com/eeshaansarda">GitHub</a>
+          <a href="https://linkedin.com/in/eeshaansarda">LinkedIn</a>
+          <a href="resume.pdf">Résumé</a>
+          <a href="mailto:sardaeeshaan@gmail.com">sardaeeshaan@gmail.com</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
 
-        <meta property="og:title" content="A brief description">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.mysite">
-        <meta property="og:description" content="A brief description">
-        <meta property="og:image" content="image.png">
+<main>
+  <div class="stage" aria-hidden="true"><div class="stage-inner" id="stage"></div><p class="cap" id="cap"></p></div>
+  <div class="chapters">
 
-        -->
+    <section class="chapter" data-scene="now" id="now">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <h2>Now at Simplismart<span class="stop">.</span></h2>
+        <p class="meta"><span>Front End Developer</span><span>Since August 2025</span></p>
+        <p class="body">I work on the console teams use to deploy, fine-tune, benchmark and monitor ML models, plus the internal tools that run it.</p>
+        <!-- Code metrics (pull requests, tests, explicit any) are left out by the owner's choice; if they are ever added, they go in this list and nowhere else. -->
+        <ul class="hl">
+          <li>Shipped most of the console's product surface: deployments, autoscaling, inference playgrounds, fine-tuning, monitoring and billing.</li>
+          <li>Moved the console off IBM Carbon onto shadcn and Tailwind, and onto one shared table engine.</li>
+          <li>Built the console's test setup from almost nothing, and tightened its TypeScript types.</li>
+          <li>Upgraded Next.js 14 to 15 and React 18 to 19 in a single change.</li>
+        </ul>
+      </div>
+    </section>
 
-        <!--
+    <section class="chapter short" data-scene="plero">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <p class="series">Selected work, 1 of 4</p>
+        <h2>Plero</h2>
+        <p class="meta"><span>2026</span><span>Electron, TypeScript</span><span>Private source</span></p>
+        <p class="body">Offline-first desktop app that fills designed document templates from typed values or PDFs, with OCR for scans and per-value provenance.</p>
+      </div>
+    </section>
 
-        <link rel="icon" href="/favicon.ico">
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <section class="chapter short" data-scene="nest">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <p class="series">Selected work, 2 of 4</p>
+        <h2>Nest</h2>
+        <p class="meta"><span>2026</span><span>Rust</span><span>Private source</span></p>
+        <p class="body">Extensible backup tool with a UI, for local drives, remote machines and cloud storage.</p>
+      </div>
+    </section>
 
-        -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@800&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="css/style.css">
+    <section class="chapter short" data-scene="wisp">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <p class="series">Selected work, 3 of 4</p>
+        <h2>Wisp</h2>
+        <p class="meta"><span>2026</span><span>Rust, Kotlin, WebAssembly</span><span>Plugins open source</span></p>
+        <p class="body">Quick-notes app for Android and desktop on plain Markdown files: a Rust core, plus WebAssembly plugins checked against a pinned list.</p>
+        <a class="go" href="https://github.com/eeshaansarda/wisp-plugins">See the plugin source</a>
+      </div>
+    </section>
 
-    </head>
-    <body>
-        <div class="viewport-container">
-            <header class="spacing-medium">
-                <nav class="top-nav">
-                    <div class="link-list">
-                        <a href="https://github.com/eeshaansarda/">Github</a>
-                        <a href="static/Resume - Eeshaan Sarda.pdf">Resume</a>
-                    </div>
-                </nav>
-            </header>
+    <section class="chapter short" data-scene="journal">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <p class="series">Selected work, 4 of 4</p>
+        <h2>Academic Journal</h2>
+        <p class="meta"><span>St Andrews</span><span>MERN stack, TypeScript, Tailwind CSS, GitHub Actions, Podman</span><span>Open source</span></p>
+        <p class="body">Platform for publishing and peer-reviewing research code, built with a team. Journals run by different teams federate through single sign-on and can pass submissions to each other.</p>
+        <a class="go" href="https://github.com/eeshaansarda/AcademicJournal">See the source</a>
+      </div>
+    </section>
 
-            <!-- Homepage section -->
-            <section>
-                <span class="page-title">Eeshaan Sarda<span>.</span></span>
-            </section>
+    <section class="chapter" data-scene="life" id="else">
+      <div class="window" aria-hidden="true"><p class="cap on">A Gosper glider gun, played by the same dots. My Game of Life dates from 2020.</p></div>
+      <div class="text">
+        <h2>Everything else<span class="stop">.</span></h2>
+        <h3>2025 and 2026</h3>
+        <ul class="else">
+          <li data-id="aura"><a href="https://aura-web-xi.vercel.app">Aura</a><span class="yr">2026</span><p>Business-card exchange for iOS and Android with QR sharing, plus a web card with one-tap Save Contact.</p></li>
+          <li data-id="no-mistakes-pr"><a href="https://github.com/kunchenguid/no-mistakes/pull/750">no-mistakes fix</a><span class="yr">2026</span><p>Merged open-source fix: keep an existing PR's base branch during CI repair and rebase.</p></li>
+          <li data-id="eechess"><a href="https://github.com/eeshaansarda/eechess">eechess</a><span class="yr">2025</span><p>Real-time online chess.</p></li>
+          <li data-id="fertility-edit"><a href="https://fertility-edit.vercel.app">Fertility Edit</a><span class="yr">2025</span><p>Reviews and expert insight on fertility products, with filters and search.</p></li>
+          <li data-id="cycling"><a href="https://github.com/eeshaansarda/cycling-route-simulator">Cycling route simulator</a><span class="yr">2025</span><p>Draw a route on a map and watch a ride play along it.</p></li>
+        </ul>
+        <h3>At St Andrews and before</h3>
+        <ul class="else">
+          <li data-id="rtp"><a href="https://github.com/eeshaansarda/ReliableTransportProtocol">Reliable transport over UDP</a><span class="yr">Coursework</span><p>A reliable transport protocol built on top of UDP.</p></li>
+          <li data-id="pipeline"><a href="https://github.com/eeshaansarda/MultiprocessPipeline">Multiprocess pipeline</a><span class="yr">Coursework</span><p>A small data-processing pipeline framework across processes.</p></li>
+          <li data-id="scripting"><a href="https://github.com/eeshaansarda/ScriptingLanguageHS">Scripting language</a><span class="yr">Coursework</span><p>Expressions, variables, I/O and loops, interpreted in Haskell.</p></li>
+          <li data-id="constraint"><a href="https://github.com/eeshaansarda/ConstraintSolver">Constraint solver</a><span class="yr">Coursework</span><p>Binary constraint solver with forward checking and arc consistency.</p></li>
+          <li data-id="messagecrypto"><a href="https://github.com/eeshaansarda/MessageCrypto">MessageCrypto</a><span class="yr">Coursework</span><p>Secure messaging: client, broker and the crypto infrastructure tying them together.</p></li>
+          <li data-id="life"><a href="https://github.com/eeshaansarda/GameOfLife">Game of Life</a><span class="yr">2020</span><p>Conway's Game of Life with custom rules and 3D automata.</p></li>
+          <li data-id="efir"><a href="https://github.com/eeshaansarda/EFIRGame">EFIR</a><span class="yr">Coursework</span><p>Survival RPG: keep the flame alive and grow its territory.</p></li>
+          <li data-id="notrogue"><a href="https://github.com/eeshaansarda/NotRogue">NotRogue</a><p>Procedural roguelike across three dungeon levels.</p></li>
+          <li data-id="eliza"><a href="https://github.com/eeshaansarda/Eliza">Eliza</a><span class="yr">2020</span><p>A chatbot in the spirit of ELIZA.</p></li>
+        </ul>
+      </div>
+    </section>
 
-            <!-- Footer -->
-            <footer class="spacing-medium">
-                <p class="text-gray">Computer Science Graduate</p>
-            </footer>
-            <div class="fullscreen background-layer">
-                <canvas id="starryBg"></canvas>
-            </div>
-        </div>
+    <section class="chapter" data-scene="experience" id="experience">
+      <div class="window" aria-hidden="true"><p class="cap on">2021 to now, newest on top. Blue is where I am.</p></div>
+      <div class="text">
+        <h2>Experience<span class="stop">.</span></h2>
+        <!-- data-spans holds one start-end pair per stint, in years plus month/12 (Aug 2025 starts at 2025.58); the dots draw the timeline from it. -->
+        <ol class="jobs">
+          <li data-spans="2025.58-now"><b>Front End Developer, Simplismart</b><span class="yr">Aug 2025 - now</span><p>Product and platform UI for an MLOps console; internal tools; voice-AI demo apps.</p></li>
+          <li data-spans="2024.67-2025.17"><b>Frontend Engineer, Milaap</b><span class="yr">Sep 2024 - Feb 2025</span><p>Upgraded a 10-year-old, 500,000-line React codebase. Refactored campaign flows in React Native, cutting app size by 30%, and built features in React and Rails.</p></li>
+          <li data-spans="2023.58-2024.67 2025.17-2025.58"><b>Co-founder Tech, Pioneer Infosolution</b><span class="yr">Aug 2023 - Aug 2024<br>Mar 2025 - Jul 2025</span><p>Built a React Native fleet-tracking app, a cable selector tool used by 100+ dealers, and a coupon redemption system for offline cable sales.</p></li>
+          <li data-spans="2022.42-2022.58"><b>Infrastructure Intern, Rustiq Technology</b><span class="yr">Jun 2022 - Jul 2022</span><p>Docker Compose setups simulating Solana clusters; debugged Rust components and configured multi-node validators.</p></li>
+          <li data-spans="2021.75-2022.17"><b>Software Engineering Intern, University of St Andrews</b><span class="yr">Oct 2021 - Feb 2022</span><p>Improved generic programming support in the Idris compiler, so it handles broader expression patterns.</p></li>
+          <li data-spans="2021.33-2021.67"><b>Software Engineering Intern, Dekho Network</b><span class="yr">May 2021 - Aug 2021</span><p>Built 10+ landing pages and reusable UI modules on the MERN stack, with analytics and lead capture behind them.</p></li>
+        </ol>
+        <p class="edu"><b>BSc Computer Science</b>, University of St Andrews, 2019 - 2023. Dean's List 2020-21; Winner, St Andrews Hackathon 2020; Instructor, Code First Girls.</p>
+      </div>
+    </section>
 
-        <!-- Include javascript files here -->
-        <script src="js/script.js"></script>
-    </body>
+    <section class="chapter contact short" data-scene="contact" id="contact">
+      <div class="window" aria-hidden="true"></div>
+      <div class="text">
+        <h2>Say hello<span class="stop">.</span></h2>
+        <a class="mail" href="mailto:sardaeeshaan@gmail.com">sardaeeshaan@gmail.com</a>
+        <nav class="links" aria-label="Elsewhere, again">
+          <a href="https://github.com/eeshaansarda">GitHub</a>
+          <a href="https://linkedin.com/in/eeshaansarda">LinkedIn</a>
+          <a href="resume.pdf">Résumé</a>
+        </nav>
+        <p class="fine">Every dot on this page is drawn and moved by your GPU. With reduced motion on, they hold still.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+</body>
 </html>
